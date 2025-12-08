@@ -37,4 +37,4 @@ mvn clean javafx:run
 
 ## Option B - Run Packaged Runtime
  A pre-packaged java executable file has been prepared.
- To run: open `image/bin` and run `LIV2EB.bat`
+ To run: open `target/image/bin` and run `LIV2EB.bat`
