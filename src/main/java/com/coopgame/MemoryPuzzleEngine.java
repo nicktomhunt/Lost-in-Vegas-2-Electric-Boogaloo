@@ -70,7 +70,7 @@ public class MemoryPuzzleEngine {
     public String getStatus()               { return status; }
 
     public void pick(int r, int c) {
-        // If there is a previous mismatched pair still showing,
+        // If there is a previous pair still showing,
         // hide it first when the next card is selected.
         if (currentlyRevealed == 0 && pendingHide) {
             revealed[h1r][h1c] = false;
@@ -101,11 +101,9 @@ public class MemoryPuzzleEngine {
                 } else {
                     status = "Match! Player " + (playerOneTurn ? "1" : "2") + " goes again.";
                 }
-                // No pending hide – they stay revealed as matched
                 pendingHide = false;
             } else {
-                // Not a match: leave them revealed FOR NOW,
-                // but remember to hide them on the next pick.
+                // remember to hide on the next pick.
                 h1r = r1; h1c = c1;
                 h2r = r2; h2c = c2;
                 pendingHide = true;

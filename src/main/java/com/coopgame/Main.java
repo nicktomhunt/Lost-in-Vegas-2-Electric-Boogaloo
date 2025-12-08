@@ -18,7 +18,7 @@ public class Main extends Application {
         primaryStage.show();
     }
 
-    // Navigation helpers
+    // Navigation
 
     public static void showMainMenu() {
         MainMenuView root = new MainMenuView();
