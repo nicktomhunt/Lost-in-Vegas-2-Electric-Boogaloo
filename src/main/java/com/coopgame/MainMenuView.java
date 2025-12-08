@@ -11,7 +11,7 @@ public class MainMenuView extends VBox {
         setSpacing(20);
         setAlignment(Pos.CENTER);
 
-        Label title = new Label("Co-op Puzzle Game");
+        Label title = new Label("Lost in Vegas 2: Electric Boogaloo");
         Button memoryButton = new Button("Memory Puzzle");
         Button blackjackButton = new Button("Blackjack vs Dealer");
         Button quitButton = new Button("Quit");

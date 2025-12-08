@@ -9,22 +9,24 @@
     <version>1.0-SNAPSHOT</version>
 
     <properties>
-        <maven.compiler.source>23</maven.compiler.source>
-        <maven.compiler.target>23</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <!-- Match your JDK -->
+        <maven.compiler.release>21</maven.compiler.release>
+
+        <!-- LTS JavaFX version to go with JDK 21 -->
+        <javafx.version>21.0.1</javafx.version>
     </properties>
 
     <dependencies>
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-controls</artifactId>
-            <version>25</version>
+            <version>21.0.1</version>
         </dependency>
 
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-fxml</artifactId>
-            <version>25</version>
+            <version>21.0.1</version>
         </dependency>
     </dependencies>
 
@@ -40,5 +42,4 @@
             </plugin>
         </plugins>
     </build>
-    
 </project>
